@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+google-generativeai
+python-multipart
+faster-whisper
+fuzzywuzzy
+python-Levenshtein
+gTTS
+numpy
+scipy
+requests
+python-dotenv
